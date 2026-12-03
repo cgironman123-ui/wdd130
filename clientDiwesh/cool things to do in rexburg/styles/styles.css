@@ -1,0 +1,109 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Open Sans';
+    src: url("../fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf") format('truetype');
+}
+nav {
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #2C5F2D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h3, h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+}
+p {
+    font-family: 'Open Sans', sans-serif;
+}
+.logo {
+    width: 10%;
+}
+.links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    align-items: center;
+}
+.links a {
+    color: #1F4E79;
+    background-color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+footer {
+    background-color: #2C5F2D;
+    padding: 15px;
+    margin-top: 10px;
+    color: white;
+}
+.hero-img {
+    width: 75%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #1F4E79;
+    border-radius: 10px;
+}
+body {
+    background-color: #F4EBD9;
+}
+.header-text {
+    position: absolute;
+    text-align: center;
+    transform: translatey(-50em);
+    color: white;
+    left: 55%;
+}
+.intro {
+    display: block;
+    padding: 10px;
+    border: 5px solid #1F4E79;
+    border-radius: 5px;
+    justify-self: center;
+    width: 600px;
+    background-color: white;
+    text-align: center;
+}
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin: 30px auto;
+    justify-items: center;
+    color: white;
+}
+.on-campus-card, .off-campus-card, .outdoor-adv-card {
+    width: 300px;
+    min-height: 400px;
+    justify-items: center;
+    border: 5px solid #1F4E79;
+    border-radius: 10px;
+    background-color: white;
+    overflow: hidden;
+    padding: 10px;
+    text-align: center;
+    color: #2C5F2D;
+}
+.campus-img, .tabernacle-img, .dunes-img {
+    width: 100%;
+    padding: 0px;
+    object-fit: cover;
+    display: block;
+    box-sizing: border-box;
+    border: 3px solid black;
+    border-radius: 5px;
+}
+.on-campus-card a, .off-campus-card a, .outdoor-adv-card a {
+    color: #1F4E79;
+    background-color: #E07A2F;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    justify-self: center;
+}
