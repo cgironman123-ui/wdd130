@@ -168,3 +168,64 @@ body {
     grid-column: 2;
     margin-left: 10px;
 }
+.bear-world-card,
+.farm-card,
+.rapids-card,
+.teton-vu-card,
+.dunes-card,
+.resort-card,
+.mesa-falls-card,
+.menan-card,
+.teton-nat-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: repeat(4, min-content);
+    align-content: start;
+    padding: 8px;
+    min-height: 90px;
+    width: 90%;
+    max-width: 800px;
+    box-sizing: border-box;
+    border: 3px solid black;
+    border-radius: 8px;
+    border-bottom: 3px solid black;
+    color: black;
+    background-color: white;
+    box-shadow: 10px 10px 5px black;
+}
+.page3-cards img {
+    width: 150px;
+    height: 138px;
+    object-fit: cover;
+    flex-shrink: 0;
+    grid-column: 1;
+    grid-row: 1/5;
+}
+.page3-cards h3 {
+    margin: 0;
+    color: #35633d;
+    font-size: 20px;
+    grid-column: 2;
+    margin-left: 10px;
+}
+.page3-cards h4 {
+    margin: 0;
+    color: #285478;
+    font-size: 15px;
+    text-transform: uppercase;
+    grid-column: 2;
+    margin-left: 10px;
+}
+.page3-cards p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1;
+    grid-column: 2;
+    margin-left: 10px;
+}
+.page3-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
