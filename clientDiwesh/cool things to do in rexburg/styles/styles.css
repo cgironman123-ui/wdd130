@@ -168,16 +168,3 @@ body {
     grid-column: 2;
     margin-left: 10px;
 }
-/* Makes the cards stack on smaller screens */
-/* @media (max-width: 600px) {
-    .devo-card,
-    .gardens-card,
-    .planetarium-card,
-    .open-mic-card {
-        flex-direction: column;
-    }
-    .page2-cards img {
-        width: 100%;
-        height: auto;
-    }
-} */
