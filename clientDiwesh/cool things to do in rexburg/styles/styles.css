@@ -109,25 +109,6 @@ body {
     border-radius: 5px;
     justify-self: center;
 }
-
-
- /* main {
-    max-width: 768px;
-    margin: 0 auto;
-    padding: 0 24px;
-    font-family: Arial, sans-serif;
-    color: #222;
-}
-main > h1 {
-    margin: 0 0 6px;
-    color: #2b5375;
-    font-size: 22px;
-}
-main > h4 {
-    margin: 0 0 34px;
-    font-size: 16px;
-    font-weight: normal;
-} */
 .intro2 {
     text-align: center;
 }
