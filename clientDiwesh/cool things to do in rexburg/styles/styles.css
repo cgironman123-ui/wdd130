@@ -14,7 +14,7 @@ nav {
     justify-content: space-between;
     align-items: center;
 }
-h3, h1, h2 {
+h3, h1, h2, h4 {
     font-family: 'Montserrat', sans-serif;
 }
 p {
@@ -28,6 +28,7 @@ p {
     justify-content: flex-end;
     gap: 15px;
     align-items: center;
+    font-family: 'Montserrat', sans-serif;
 }
 .links a {
     color: #1F4E79;
@@ -39,7 +40,7 @@ p {
 footer {
     background-color: #2C5F2D;
     padding: 15px;
-    margin-top: 10px;
+    margin-top: 30px;
     color: white;
 }
 .hero-img {
@@ -89,6 +90,7 @@ body {
     padding: 10px;
     text-align: center;
     color: #2C5F2D;
+    box-shadow: 10px 10px black;
 }
 .campus-img, .tabernacle-img, .dunes-img {
     width: 100%;
@@ -107,3 +109,94 @@ body {
     border-radius: 5px;
     justify-self: center;
 }
+
+
+ /* main {
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 0 24px;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+main > h1 {
+    margin: 0 0 6px;
+    color: #2b5375;
+    font-size: 22px;
+}
+main > h4 {
+    margin: 0 0 34px;
+    font-size: 16px;
+    font-weight: normal;
+} */
+.intro2 {
+    text-align: center;
+}
+.page2-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.devo-card,
+.gardens-card,
+.planetarium-card,
+.open-mic-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: repeat(4, min-content);
+    align-content: start;
+    padding: 8px;
+    min-height: 90px;
+    width: 90%;
+    max-width: 800px;
+    box-sizing: border-box;
+    border: 3px solid black;
+    border-radius: 8px;
+    border-bottom: 3px solid black;
+    color: black;
+    background-color: white;
+    box-shadow: 10px 10px 5px black;
+}
+.page2-cards img {
+    width: 150px;
+    height: 138px;
+    object-fit: cover;
+    flex-shrink: 0;
+    grid-column: 1;
+    grid-row: 1/5;
+}
+.page2-cards h3 {
+    margin: 0;
+    color: #35633d;
+    font-size: 20px;
+    grid-column: 2;
+    margin-left: 10px;
+}
+.page2-cards h4 {
+    margin: 0;
+    color: #285478;
+    font-size: 15px;
+    text-transform: uppercase;
+    grid-column: 2;
+    margin-left: 10px;
+}
+.page2-cards p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1;
+    grid-column: 2;
+    margin-left: 10px;
+}
+/* Makes the cards stack on smaller screens */
+/* @media (max-width: 600px) {
+    .devo-card,
+    .gardens-card,
+    .planetarium-card,
+    .open-mic-card {
+        flex-direction: column;
+    }
+    .page2-cards img {
+        width: 100%;
+        height: auto;
+    }
+} */
